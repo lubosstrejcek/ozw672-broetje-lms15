@@ -1,5 +1,7 @@
 # OZW672 system definition for the Brötje LMS15 (device family 163)
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/lubosstrejcek)
+
 Siemens **OZW672** web servers do not recognise the **Brötje LMS15** boiler controller
 (ISR plus / ISR Plus control). After connecting it to the LPB/BSB bus, the OZW reports
 **"Version not supported"** ("Verze není podporována") and shows no data points. The
@@ -113,6 +115,13 @@ protože balík definic Siemens nemá popis pro rodinu přístrojů 163. Tento b
 (dvě upravené kopie popisu LMS15 `D00C4014`). Nahrát přes *Přenos souborů → Aktualizace →
 Definice systému*, po restartu označit OZW672.01 i LMS15 a dát **Generovat**. Seznam všech
 933 bodů je v `docs/datapoints-cs.md`.
+
+## Support
+
+If this saved you a service visit or a weekend, you can
+[buy me a coffee](https://buymeacoffee.com/lubosstrejcek). ☕
+
+<a href="https://buymeacoffee.com/lubosstrejcek"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="45"></a>
 
 ## License
 
