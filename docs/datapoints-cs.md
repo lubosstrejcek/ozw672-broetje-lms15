@@ -1,0 +1,984 @@
+# LMS15.003A100 – datové body přes OZW672 (strom z 27. 11. 2026, vlastní definice)
+
+## Čas (3 bodů)
+- Čas
+- Začátek letního času
+- Konec letního času
+
+## Bezdrát (10 bodů)
+- Prostorový přístroj 1
+- Prostorový přístroj 2
+- Prostorový přístroj 3
+- Venkovní čidlo
+- Zesilovač
+- Obslužná jednotka 1
+- Obslužná jednotka 2
+- Obslužný přístroj 3
+- Servisní přístroj
+- Vymazání všech přístrojů
+
+## Časový program 1 (8 bodů)
+- Časový program TO1 pondělí
+- Časový program TO1 úterý
+- Časový program TO1 středa
+- Časový program TO1 čtvrtek
+- Časový program TO1 pátek
+- Časový program TO1 sobota
+- Časový program TO1 neděle
+- Standardní nastavení programu TO1
+
+## Časový program 3 (8 bodů)
+- Časový program TO3 pondělí
+- Časový program TO3 úterý
+- Časový program TO3 středa
+- Časový program TO3 čtvrtek
+- Časový program TO3 pátek
+- Časový program TO3 sobota
+- Časový program TO3 neděle
+- Standardní nastavení programu 3
+
+## Časový program 4 (8 bodů)
+- Časový program  4 Pondělí
+- Časový program  4 Úterý
+- Časový program  4 Středa
+- Časový program  4 Čtvrtek
+- Časový program  4 Pátek
+- Časový program  4 Sobota
+- Časový program  4 Neděle
+- Standardní nastavení programu 4
+
+## Časový program 5 (8 bodů)
+- Časový program 5 Pondělí
+- Časový program 5 Úterý
+- Časový program 5 Středa
+- Časový program 5 Čtvrtek
+- Časový program 5 Pátek
+- Časový program 5 Sobota
+- Časový program 5 Neděle
+- Standardní nastavení programu 5
+
+## Prázdninové programy TO1 (17 bodů)
+- Prázdninová perioda 1 TO1: První den
+- Prázdninová perioda 1 TO1: Poslední den
+- Prázdninová perioda 2 TO1: První den
+- Prázdninová perioda 2 TO1: Poslední den
+- Prázdninová perioda 3 TO1: První den
+- Prázdninová perioda 3 TO1: Poslední den
+- Prázdninová perioda 4 TO1: První den
+- Prázdninová perioda 4 TO1: Poslední den
+- Prázdninová perioda 5 TO1: První den
+- Prázdninová perioda 5 TO1: Poslední den
+- Prázdninová perioda 6 TO1: První den
+- Prázdninová perioda 6 TO1: Poslední den
+- Prázdninová perioda 7 TO1: První den
+- Prázdninová perioda 7 TO1: Poslední den
+- Prázdninová perioda 8 TO1: První den
+- Prázdninová perioda 8 TO1: Poslední den
+- Druh provozu Prázdniny TO1
+
+## Topný okruh 1 (49 bodů)
+- Druh provozu TO1
+- Komfortní žádaná teplota TO1
+- Útlumová žádaná teplota  TO1
+- Protimrazová  teplota TO1
+- Maximální komfortní žádaná teplota TO1
+- Strmost topné křivky TO1
+- Posun topné křivky TO1
+- Adaptace topné křivky TO1
+- Automatika přepínání léto/zima TO1
+- Denní topná mez TO1
+- 24 hod. topný limit
+- Minimální žádaná teplota náběhu TO1
+- Maximální žádaná teplota náběhu TO1
+- Žádaná teplota prostorového termostatu TO2
+- Swi on ratio room thermosta HC1
+- Prodleva T požadavku
+- Vliv prostoru TO1
+- Spínací diference T prostoru TO1
+- Topná mez prostorového regulátoru TO1
+- Rychlé natopení TO1
+- Rychlý útlum TO1
+- Optimalizace času zapnutí TO1
+- Optimalizace času vypnutí TO1
+- Začátek zvyšování útlum. žádané teploty TO1
+- Konec zvyšování útlum žád teploty TO1
+- Trvalý chod čerpadla
+- Ochrana čerpadlaproti přehřátí TO1
+- Převýšení na směšovači TO1
+- Typ pohonu TO1
+- Spínací diference pohonu TO1
+- Doba chodu pohonu TO1
+- P-pásmo (Xp) TO1
+- Integrační konstanta (Tn) TO1
+- Funkce vysoušení podlahy TO1
+- Žádaná teplota vysoušení ručně TO1
+- Žádaná teplota náběhu vysoušení TO1
+- Den vysoušení TO1
+- Odběr přebytečného tepla TO1
+- s Akumulací
+- S předregulací/podávacím čerpadlem
+- Čerpadlo, snížení otáček TO1
+- Starting speed HC1
+- Min. otáčky čerpadla TO1
+- Max. otáčky čerpadla TO1
+- Char. korekce při 50% ot.
+- Čas. konst filtru a otáček
+- Flow setp readj speed ctrl HC1
+- Přepínač druhu provozu
+- TO1 Přepínání druhu provozu
+
+## Příprava TV (16 bodů)
+- Druh přípravy TV
+- Jmenovitá žádaná teplota TV
+- Útlumová žádaná teplota TV
+- Přiřazení programu TV
+- Přednost nabíjení TV
+- Legionelní funkce
+- Legionelní funkce periodicky
+- Legionelní funkce fixně
+- Čas Legionelní funkce
+- Žádaná teplota legionelní funkce
+- Doba trvání legionelní funkce
+- Cirkulační čerpadlo při legonelní funkci
+- Program cirkulačního čerpadla
+- Cyklování cirkulačního čerpadla
+- Žádaná teplota cirkulace
+- TV Přepínání druhu přípravy
+
+## Kotel (47 bodů)
+- Uvolnění kotle pod venkovní teplotou
+- Nabíjení Akumulace
+- Minimální žádaná teplota kotle
+- Maximální žádaná teplota kotle
+- Žádaná teplota kotle v ručním provozu
+- Minimální doba chodu hořáku
+- Minimální doba klidu hořáku
+- Max. regulační odchylka bez přeruš. min. pauzy
+- Doba doběhu čerpadla
+- Doběh čerpadla po TV
+- Omezení teploty zpátečky
+- Protimrazová ochrana čerpadla kotle
+- Č KotlePřiCentrálnímVypnutí
+- Působení blokace zdroje
+- Maximální teplotní diference
+- Teplotní dif. nominální
+- Modulace čerpadla
+- Startovací rychlost
+- Minimální otáčky kotlového čerpadla
+- Maximální otáčky kotlového čerpadla
+- Jmenovitý výkon kotle
+- Jmenovitý výkon základního stupně
+- Výkon pro min. otáčky Č
+- Výkon pro max. otáčky Č
+- Maximální otáčky ventilátoru v režimu vytápění
+- Max.ot.vent.plné nabíjení TV
+- Max Ot. Ventilátoru při TV
+- Odstavení Vent. v rež. vyt.
+- Zpoždění vypnutí ventilátor
+- Stabilizace plamene
+- Otáčky stabilizace plamene
+- Prodleva regulátoru po zapnutí hořáku
+- Spínací dif. zap. TO
+- Spínací dif. min. vyp. TO
+- Spínací dif. max. vyp. TO
+- Doba ustálení TO
+- Spínací dif. zap. TV
+- Spínací dif. min. vyp. TV
+- Spínací dif. max. vyp. TV
+- Doba ustálení TV
+- Prodleva spec. T požadavku
+- Mez teploty spalin pro redukci výkonu
+- Bod vypnutí teploty spalin
+- Měření plynu
+- Měření plynu přepočet
+- Zpoždění vyp. plyn. klapky
+- Funkce automatického odvzdušnění
+
+## Sitherm Pro (80 bodů)
+- Filtrovaný ionizační proud
+- Požad ionizačního proudu
+- Křivka pož. Ion. proudu
+- Pozice krokového motoru
+- Požadavek poz. krok motoru
+- Hodnota kvality plynu
+- Kontrolní hodnota
+- Fáze provozu
+- Max. doba hledání
+- Min. doba hledání
+- Přestávka po min.
+- Fixed initial control time
+- Max. Regulační zpoždění
+- Čas stabilizace regulátoru
+- Filtr.konst. autoadaptace
+- Mrtvé pásmo reguátoru
+- Reset čítače opakování
+- Pozice krok. motoru max.
+- Pozice krok. motoru min.
+- Exotický plyn rampa ventilat
+- Exotický přírodní plyn delta
+- Exotický zkapalněný plyn d.
+- RychlSkupiny spec.funkce
+- Uvolnění nastav.  typu plynu
+- Typ plynu
+- Typ plynu
+- Spuštění testu skluzu
+- ADA bod sepnutí
+- ADA výsledek
+- ADA filtr hodnot
+- ADA korekce
+- ADA uplynulý čas
+- ADA vypršení intervalu 1
+- Reset testu
+- Nedokončený proudový test
+- Weighting factor for current drift test value
+- Weighting factor 1 for neighbor ADA test value
+- Weighting factor 2 for neighbor ADA test value
+- Weighting factor 3 for neighbor ADA test value
+- Wait time before drift test
+- ADA band for heating and DHW lower limit
+- ADA band for heating and DHW upper limit
+- ADA band for WH lower limit
+- ADA band for WH upper limit
+- Duration drift test T1
+- Duration drift test T2
+- Duration drift test T41
+- Duration drift test T42
+- ADA interval 1
+- ADA interval 2
+- ADA interval 3
+- ADA init lock time
+- ADA result P1
+- ADA filter value P1
+- ADA correction P1
+- ADA time last test P1
+- ADA result P2
+- ADA filter value P2
+- ADA correction P2
+- ADA time last test P2
+- ADA result P3
+- ADA filter value P3
+- ADA correction P3
+- ADA time last test P3
+- ADA result P4
+- ADA filter value P4
+- ADA correction P4
+- ADA time last test P4
+- ADA result P5
+- ADA filter value P5
+- ADA correction P5
+- ADA time last test P5
+- ADA result P6
+- ADA filter value P6
+- ADA correction P6
+- ADA time last test P6
+- ADA result P7
+- ADA filter value P7
+- ADA correction P7
+- ADA time last test P7
+
+## Sitherm Pro natural gas (23 bodů)
+- Kontrolní hodnota max.
+- Kontrolní hodnota start
+- KontrolníHodnotaPosunRampy
+- Kontrolní hodnota nárůst
+- Kontrolní hodnota stop
+- Control value incr ignition with learning value
+- Kontrolní hodnota min.
+- Ion curr filter constant
+- ADA measuring time
+- Upper speed for ADA P1
+- Lower speed for ADA P1
+- Upper speed for ADA P2
+- Lower speed for ADA P2
+- Upper speed for ADA P3
+- Lower speed for ADA P3
+- Upper speed for ADA P4
+- Lower speed for ADA P4
+- Upper speed for ADA P5
+- Lower speed for ADA P5
+- Upper speed for ADA P6
+- Lower speed for ADA P6
+- Upper speed for ADA P7
+- Lower speed for ADA P7
+
+## Sitherm Pro liquefied gas (23 bodů)
+- Kontrolní hodnota max.
+- Kontrolní hodnota start
+- KontrolníHodnotaPosunRampy
+- Kontrolní hodnota nárůst
+- Kontrolní hodnota stop
+- Control value incr ignition with learning value
+- Kontrolní hodnota min.
+- Ion curr filter constant
+- ADA measuring time
+- Upper speed for ADA P1
+- Lower speed for ADA P1
+- Upper speed for ADA P2
+- Lower speed for ADA P2
+- Upper speed for ADA P3
+- Lower speed for ADA P3
+- Upper speed for ADA P4
+- Lower speed for ADA P4
+- Upper speed for ADA P5
+- Lower speed for ADA P5
+- Upper speed for ADA P6
+- Lower speed for ADA P6
+- Upper speed for ADA P7
+- Lower speed for ADA P7
+
+## Zásobník TV (34 bodů)
+- Nabíjení TV
+- Předstih nabíjení
+- Teplá voda nucené nabíjení
+- Převýšení žádané teploty náběhu TV
+- Převýšení při přečerpávání TV
+- Čidlo regulace TV
+- Spínací diference TV
+- Omezení doby nabíjení TV
+- Ochrana proti vybíjení TV
+- Maximální teplota nabíjení TV
+- Teplota zpětného chlazení TV
+- Zpětné chlazení zásobníku TV Kotel/TO
+- Zpětné chlazení zásobníku TV solárem
+- Druh provozu elektrické  topné  spirály TV
+- Uvolnění elektrické topné spirály TV
+- Regulace elektrické topné spirály TV
+- Automatický Push TV
+- Odběr přebytečného tepla do TV
+- S vyrovnávacím zásobníkem
+- S předregulací / podávacím čerpadlem
+- Se solárem
+- Minimální otáčky čerpadla TV
+- Maximální otáčky čerpadla TV
+- Startovací rychlost nab.čer
+- Start rychlost cirk. č.
+- Strategie přečerpávání TV
+- Porovnávací teplota TV na čidle
+- Meziokruh dobíjení
+- Nabíjení TV cirkulace nárůst
+- Max. překročení T cirkulace
+- Náběhová T zpoždění
+- Úplné nabíjeni s B36
+- Min dT pro start Q33
+- Zpoždění při překr.T cirk.
+
+## Všeobecné funkce (15 bodů)
+- T dif. zap. dT regulátor 1
+- T dif. vyp. dT regulátor 1
+- Při teplotě min dT reg.1
+- Čidlo 1 dT regulátor 1
+- Čidlo 2 dT regulátor 1
+- V čase min dT regulátor 1
+- Čerpadlo/přep.ventil K21
+- T dif. zap. dT regulátor 2
+- T dif. vyp. dT regulátor 2
+- Při teplotě min dT reg.2
+- Čidlo 1 dT regulátor 2
+- Čidlo 2 dT regulátor 2
+- V čase min dT regulátor 2
+- Čerpadlo/přep.ventil K22
+- Outside air temp control
+
+## Konfigurace (147 bodů)
+- Topný okruh 1
+- Okruh chlazení 1
+- Topný okruh 2
+- Topný okruh 3
+- Čidlo TV
+- Ovládací prvek TV
+- Doba vypnutí čerpdel při změně vyt po TV
+- Prodleva vypnutí čerpadel při změně vyt->TV
+- Základní pozice ventilu TV
+- Oddělení okruhu nabíjení TV
+- Typ kontaktu pro ventil TV
+- Sřední poloha ventilu TV
+- Řízení čerpadla kotle / TV
+- Č Kotle při ohřevu TV
+- Solární akční člen
+- Externí solární výměník
+- Kombinovaný zásobník
+- Výstup relé QX1
+- Výstup relé QX2
+- Výstup relé QX3
+- Výstup relé QX4
+- Vstup čidla BX1
+- Vstup čidla BX2
+- Vstup čidla BX3
+- Funkce vstupu H1
+- Působení kontaktu H1
+- Hodnota teploty 1 H1
+- Působení kontaktu 1 H1
+- Hodnota teploty 2 H1
+- Působení kontaktu 2 H1
+- Funkce vstupu H3
+- Působení kontaktu H3
+- Hodnota teploty 1 H3
+- Působení kontaktu 1 H3
+- Hodnota teploty 2 H3
+- Působení kontaktu 2 H3
+- Funkce vstupu H4
+- Typ kontaktu H4
+- Hodnota frekvence 1 H4
+- Působení kontaktu 1 H4
+- Hodnota frekvence 2 H4
+- Působení kontaktu 2 H4
+- Funkce vstupu H5
+- Typ kontaktu H5
+- Funkce vstupu H6
+- Typ kontaktu H6
+- Funkce vstupu H7
+- Typ kontaktu H7
+- Funkce rozšiřujícího modulu 1
+- Funkce rozšiřujícího modulu 2
+- Funkce rozšiř modulu 3
+- Funkce vstupu EX21 modul 1
+- Funkce vstupu EX21 modul 2
+- Funkce vstupu EX21 modul 3
+- Výstup relé QX21 modul 1
+- Výstup relé QX22 modul 1
+- Výstup relé QX23 modul 1
+- Výstup relé QX21 modul 2
+- Výstup relé QX22 modul 2
+- Výstup relé QX23 modul 2
+- Výstup relé QX21 modul 3
+- Výstup relé QX22 modul 3
+- Výstup relé QX23 modul 3
+- Vstup čidla BX21 modul 1
+- Vstup čidla BX22 modul 1
+- Vstup čidla BX21 modul 2
+- Vstup čidla BX22 modul 2
+- Vstup čidla BX21 modul 3
+- Vstup čidla BX22 modul 3
+- Fce. vstupu H2/H21 modul1
+- Typ kontaktu H2/21 modul1
+- Volt hod1 H2/21 modul 1
+- F.hodnota 1 H2/H21 modul1
+- Volt hod2 H2/21 modul 1
+- F.hodnota 2 H2/H21 modul1
+- Fce. vstupu H2/H21 modul2
+- Typ kontaktu H2/21 modul2
+- Volt hod1 H2/21 modul 2
+- F.hodnota 1 H2/H21 modul2
+- Volt hod2 H2/21 modul 2
+- F.hodnota 2 H2/H21 modul2
+- Fce. vstupu H2/H21 modul3
+- Typ kontaktu H2/21 modul3
+- Volt hod1 H2/21 modul 3
+- F.hodnota 1 H2/H21 modul3
+- Volt hod2 H2/21 modul 3
+- F.hodnota 2 H2/H21 modul3
+- Signál výstupu UX
+- Výběr funkce vstupu P1
+- Logika signálu výstupu P1
+- Typ čidla soláru
+- Korekce čidla soláru 1 (B6)
+- Korekce čidla venkovní teploty
+- Časová konstanta budovy
+- Časová konstanta žádané teploty
+- Centrální řízení žádané teploty náběhu
+- Protimrazová ochrama zařízení
+- Doba protočení čerp/ventilu
+- Uložení stavu čidel
+- Reset na stand. parametry
+- Kontrolní číslo zdroje 1
+- Kontrolní číslo zdroje 2
+- Kontrolní číslo zásobníku
+- Kontrolní číslo topných okruhů
+- Verze softwaru
+- Identifikace přístrojů
+- Funkce výstupu UX21modul1
+- Signál log.výst. UX21 modul1
+- Signál výstupu UX21 modul1
+- Funkce výstupu UX22modul1
+- Signál log.výst. UX22 modul1
+- Signál výstupu UX22 modul1
+- Funkce výstupu UX21modul2
+- Signál log.výst. UX21 modul2
+- Signál výstupu UX21 modul2
+- Funkce výstupu UX22modul2
+- Signál log.výst. UX22 modul2
+- Signál výstupu UX22 modul2
+- Funkce výstupu UX21modul3
+- Signál log.výst. UX21 modul3
+- Signál výstupu UX21 modul3
+- Funkce výstupu UX22modul3
+- Signál log.výst. UX22 modul3
+- Signál výstupu UX22 modul3
+- Funkce OT kanál 1
+- Funkce OT kanál 2
+- Prostorový přístroj TO1
+- Prostorový přístroj TO2
+- Prostorový přístroj TO3
+- Externí ovládání TV
+- Blokové schéma kotle
+- Blokové schéma soláru
+- Podschéma TO1
+- Podschéma TO2
+- Dílčí diagram TO3
+- Blokové schéma Akumulace
+- Blokové schéma nádrže TV
+- Blokové schéma Převodníku
+- Podschéma kotle na dřevo
+- Podschéma bazénu
+- Podschéma Hydreulické výhybky
+- Podschéma průtokového ohřevu TV
+- Dílčí diagram OS1
+- Dílčí diagram OS2
+- Dílčí diagram okruhu bazénu
+- Stav kaskády
+- Modbus interface available
+
+## Systém LPB (15 bodů)
+- Adresa LPB
+- Napájení LPB
+- Status napájení LPB
+- Zobrazení systémového hlášení
+- Prodleva alarmu
+- Rozsah přepínání
+- Automatika přepnutí léto/zima
+- Přepínání druhu provozu
+- Ruční zablokování zdroje
+- Přiřazení TV
+- Kaskádní master
+- Externí zdroj při Eku
+- Hranice venkovní teploty pro externí zdroje tepl
+- Provozní čas
+- Zdroj venkovní teploty
+
+## Chyby (89 bodů)
+- Chybové hlášení
+- Interní diagnostický kód
+- Aktuální hodnota chybové fáze
+- Reset relé alarmu
+- Doba alarmu teploty náběhu Topný okruh 1
+- Doba alarmu teploty náběhu topného okruhu 2
+- Doba náběhu TO3 Alarm
+- Doba alarmu teploty kotle
+- Čas přípravy TV výstraha
+- Časový bod historie poruchy na vstupu 1
+- Kód poruchy Historie vstupu 1
+- Historická hodnota 1 diagnózy chyby
+- Historická hodnota 1 chybové fáze
+- Časový bod historie poruchy na vstupu 2
+- Kód poruchy historie vstupu 2
+- Historická hodnota 2 diagnózy chyby
+- Historická hodnota 2 chybové fáze
+- Časový bod historie na vstupu 3
+- Kód poruchy historie na vstupu 3
+- Historická hodnota 3 diagnózy chyby
+- Historická hodnota 3 chybové fáze
+- Časový bod historie poruchy na vstupu 4
+- Kód poruchy historie na vstupu 4
+- Historická hodnota 4 diagnózy chyby
+- Historická hodnota 4 chybové fáze
+- Časový bod historie poruchy na vstupu 5
+- Kód poruchy historie na vstupu 5
+- Historická hodnota 5 diagnózy chyby
+- Historická hodnota 5 chybové fáze
+- Časový bod historie poruchy na vstupu 6
+- Kód poruchy hHistorie na vstupu 6
+- Kód diagnostiky SW 6
+- Fáze hořáku 6
+- Časový bod historie poruchy na vstupu 7
+- Kód poruchy historie na vstupu 7
+- Kód diagnostiky SW 7
+- Fáze hořáku 7
+- Časový bod historie poruchy na vstupu 8
+- Kód poruchy historie na vstupu 8
+- Kód diagnostiky SW 8
+- Fáze hořáku 8
+- Časový bod historie poruchy na vstupu 9
+- Kód poruchy historie na vstupu 9
+- Kód diagnostiky SW 9
+- Fáze hořáku 9
+- Časový bod historie poruchy na vstupu 10
+- Kód poruchy historie na vstupu 10
+- Kód diagnostiky SW 10
+- Fáze hořáku 10
+- Historie 11
+- Kód poruchy 11
+- Kód diagnostiky SW 11
+- Fáze hořáku 11
+- Historie 12
+- Kód poruchy 12
+- Kód diagnostiky SW 12
+- Fáze hořáku 12
+- Historie 13
+- Kód poruchy 13
+- Kód diagnostiky SW 13
+- Fáze hořáku 13
+- Historie 14
+- Kód poruchy 14
+- Kód diagnostiky SW 14
+- Fáze hořáku 14
+- Historie 15
+- Kód poruchy 15
+- Kód diagnostiky SW 15
+- Fáze hořáku 15
+- Historie 16
+- Kód poruchy 16
+- Kód diagnostiky SW 16
+- Fáze hořáku 16
+- Historie 17
+- Kód poruchy 17
+- Kód diagnostiky SW 17
+- Fáze hořáku 17
+- Historie 18
+- Kód poruchy 18
+- Kód diagnostiky SW 18
+- Fáze hořáku 18
+- Historie 19
+- Kód poruchy 19
+- Kód diagnostiky SW 19
+- Fáze hořáku 19
+- Historie 20
+- Kód poruchy 20
+- Kód diagnostiky SW 20
+- Fáze hořáku 20
+
+## Údržba/Servis (25 bodů)
+- Interval údržby provozních hodin
+- Provozní hodiny od údržby
+- Interval údržby startu hořáku
+- Starty hořáku od údržby
+- Interval servisu
+- Doba od údržby
+- Mez otáček ventilátoru pro servisní hlášení
+- Hlášení udržby ionizačního proudu
+- Funkce Kominík
+- Výkon hořáku funkce Kominík
+- Ruční provoz
+- Funkce vypnutí regulátoru
+- Žád tepl. vypnutí regulátoru
+- Funkce odvětrání
+- Typ odvzdušnění
+- Uvedení do provozu
+- Telefon na servis
+- USB pamět typ kotle
+- Pstick data description
+- USB pamět příkaz
+- USB pamět načítání
+- PStick status
+- Serial number of parameter stick used last
+- Parameter stick storage position
+- OEM parameter stick data set number
+
+## Test vstupů a výstupů (52 bodů)
+- Test relé
+- Test výstupu P1
+- Výstup PWM  P1
+- Venkovní teplota B9
+- Teplota B3/B38
+- Teplota kotle B2
+- Test výstupu UX21 modul 1
+- Voltage value UX21 module 1
+- PWM signal UX21 module 1
+- Test výstupu UX22 modul 1
+- Voltage value UX22 module 1
+- PWM signal UX22 module 1
+- Test výstupu UX21 modul 2
+- Voltage value UX21 module 2
+- PWM signal UX21 module 2
+- Test výstupu UX22 modul 2
+- Voltage value UX22 module 2
+- PWM signal UX22 module 2
+- Test výstupu UX21 modul 3
+- Voltage value UX21 module 3
+- PWM signal UX21 module 3
+- Test výstupu UX22 modul 3
+- Voltage value UX22 module 3
+- PWM signal UX22 module 3
+- Teplota čidla BX1
+- Teplota čidla BX2
+- Teplota čidla BX3
+- Teplota čidla BX4
+- Teplota čidla BX21 Modul 1
+- Teplota čidla BX22 Modul 1
+- Teplota čidla BX21 Modul 2
+- Teplota čidla BX22 Modul 2
+- Teplota čidla BX21 modul 3
+- Teplota čidla BX22 modul 3
+- Signál napětí  H1
+- Stav kontaktu H1
+- Signál napětí H2 modul 1
+- Stav kontaktu H2 modul 1
+- Signál napětí H2 modul 2
+- Stav kontaktu H2 modul 2
+- Signál napětí H2 modul 3
+- Stav kontaktu H2 modul 3
+- Signál napětí H3
+- Stav kontaktu H3
+- Frekvence H4
+- Stav kontaktu H4
+- Stav kontaktu H5
+- Stav kontaktu H6
+- Stav kontaktu H7
+- Vstup EX21 modul 1
+- Vstup EX21 modul 2
+- Vstup EX21 modul 3
+
+## Stav zařízení (11 bodů)
+- TO1 - stav
+- TO2 - stav
+- Stav TO3
+- TV - stav
+- Kotel - stav
+- Solár - stav
+- Kotle na dřevo - stav
+- Stav hořáku
+- Akumulace - stav
+- Bazén - stav
+- Stav  SithermPro
+
+## Diagnostika zdroje (60 bodů)
+- Čerpadlo kotle Q1
+- Otáčky čerpadla kotle
+- Teplota kotle
+- Regulovaná teplota
+- Žádaná teplota kotle
+- Regulovaný požadavek
+- Bod sepnutí kotle
+- Bod sepnutí TV
+- Control sensor
+- Teplota zpátečky
+- Žádaná teplotá zpátečky
+- Teplota spalin
+- Maximální hodnota teploty spalin
+- Primár teplota
+- Otáčky ventilátoru
+- ŽádHodnVentilátoruHořáku
+- Aktuální řízení ventilátoru
+- Modulace hořáku
+- Tlak vody
+- Ionizační proud
+- Provozní hodiny hořáku stupně 1
+- Počet startů hořáku stupně 1
+- Provozní hodiny vytápění
+- Provozní hodiny TV
+- Průtok kotle
+- Plynu na vytápění
+- Plynu na TV
+- Plynu celkem
+- Plynu pro vytápění
+- Plynu pro TV
+- Energie z plynu
+- Aktuální fáze
+- Stav čerpadla soláru 1 (Q5)
+- Solární akční člen zásobníku K8
+- Solární akční člen Bazénu K18
+- Otáčky čerpadla kolektoru 1
+- Otáčky solár.čerpadla externího výměník
+- Otáčky solár.čerpadla Akumulace
+- Otáčky čerpadla soláru do bazénu
+- Solár teplota B6
+- Solár maximální teplota B6
+- Minimální skutečná teplota soláru 1 (B6)
+- Diference Solár / TV
+- Diference solár / akumulace
+- Diference Solár / TV
+- Teplota náběhu soláru pro solární zisk B63
+- Teplota zpátečky soláru pro solární zisk B64
+- Denní zisk solární energie
+- Celkový zisk solární energie
+- Solární výnos provozních hodin
+- Přehřátí soláru Provozní hodiny
+- Provozní hod. Č soláru
+- Čidlo kotle na dřevo B22
+- Provozní doba kotle na dřevo
+- State of 2nd boiler pump speed (Q27)
+- Stav čerpadla bypasu kotle (Q12)
+- Blokování kotle přes kontakt H
+- Solární čerpadlo externího výměníku K9
+- patří kotli na dřevo  (Q10)
+- Ionization current limitation, lower speed limit
+
+## Diagnostika spotřebičů (108 bodů)
+- Venkovní teplota
+- Min. venkovní teplota
+- Max. venkovní teplota
+- Tlumená venkovní teplota
+- Geometrická venkovní teplota
+- Čerpadlo TO1
+- Směšovač 1 Otv.
+- Směšovač 1 Zav.
+- TO1 otáčky čerpadla
+- TO1 teplota prostoru
+- TO1 aktuální žádaná teplota prostoru
+- TO1 Teplota náběhu
+- TO1 žádaná korigovaná teplota náběhu
+- Prostorový termostat TO1
+- TO2 Čerpadlo Q6
+- TO2 směšovač Otvírá Y5
+- TO2 směšovač Zavírá Y6
+- TO2 otáčky čerpadla
+- TO2 teplota prostoru
+- TO2 aktuální žádaná teplota prostoru
+- TO2 Teplota náběhu
+- TO2 žádaná korigovaná teplota náběhu
+- Prostorový termostat TO2
+- Čerpadlo TO3
+- Ventil TO3 otevírá
+- Ventil TO3 zavírá
+- Otáčky čerpadla TO3
+- Teplota prostoru 3
+- Žádaná T prostoru 3
+- Teplota náběhu 3
+- Žádaná teplota náběhu 3
+- Prostorový termostat 3
+- Čerpadlo TV
+- TV čerpadlo meziokruhu Q33
+- TV Otáčky čerpadla nabíjení
+- TV Otáčky čerpadla přečerpávacího okruhu
+- Otáčky čerpadla průtokového ohřevu
+- TV Skutečná teplota  B3
+- TV aktuální žádaná teplota
+- TV Skutečná teplota  B31
+- TV cirkulační teplota
+- TV nabíjecí teplota
+- TV průtokový ohřev Aktuální teplota
+- TV průtokový ohřev Požadavek
+- TV průtok
+- Žád.T náběhu OS1
+- Žád.T náběhu OS2
+- Žád.T náběhu Bazén
+- Bazén teplota B13
+- Bazén žádaná teplota
+- Předregulace teplota
+- Předregulace žádaná teplota
+- Teplota náběhové vody
+- Teplota náběhové vody - žádaná hodnota
+- Společná teplota zpátečky
+- Výkonový požadavek náběhu
+- Akumulace teplota B4
+- Akumulace žádaná teplota
+- Akumulace teplota B41
+- Akumulace teplota B42
+- Tlak vody H1
+- Tlak vody H2
+- Tlak vody H3
+- Speciální teplota 1
+- Speciální teplota 2
+- Stav relé QX1
+- Stav relé QX2
+- Stav relé QX3
+- Stav relé  QX4
+- Stav relé QX21 Modul 1
+- Stav relé QX22 Modul 1
+- Stav relé QX23 Modul 1
+- Stav relé QX21 Modul 2
+- Stav relé QX22 Modul 2
+- Stav relé QX23 Modul 2
+- Výstup relé QX21 modul 3
+- Výstup relé QX22 modul 3
+- Výstup relé QX23 modul 3
+- TO1 2. stupně čerpadla  Q21
+- TO1 Přepínání druhu provozu
+- TO2 2. Stupně čerpadla Q22
+- TO2 Přepínání druhu provozu
+- TO3 2. stupně čerpadla Q23
+- TO3 Přepínání druhu provozu
+- TV elektrická topná spirála K6
+- TV stav cirkulačního čerpadla  Q4
+- TV Přepínání druhu přípravy
+- Čerpadlo H1 Q15
+- Čerpadlo H2 Q18
+- Čerpadlo H3 Q19
+- Podávací čerpadlo Q14
+- Předregulace směšovač  Otvírá Y19
+- Předregulace směšovač  Zavírá Y20
+- Akumulace zablokování zdroje tepla Y4
+- Časový program  5 K13
+- Akumulace ventil zpátečky Y15
+- Požadavek na teplo K27
+- Čerpadlo průtokového ohřevu Q34
+- Akumulace přečerpávací čerpadlo Q11
+- TV směšovací čerpadlo Q35
+- Průtokový spínač
+- Stav relé alarmu (K10)
+- State of status output (K35)
+- State of status information (K36)
+- State of flue gas damper (K37)
+- State of fan shutdown (K38)
+- Status delta-T controller 1 (K21)
+- Status delta-T controller 2 (K22)
+
+## Hořáková automatika (54 bodů)
+- Doba předvětrání
+- Min doba předvětrání
+- Žádané otáčky ventilátoru v předvětrání
+- Min.Ot. předvětrání
+- Tolerance ot. předvětrání
+- Žádané otáčky ventilátoru při zapalování
+- Max. ot. zapalování
+- Tolerance. ot. zapalování
+- Doba před zapálením
+- Bezpečnostní čas
+- BezpečnostníČasZapalování
+- Min. výkon otáčky
+- Min. výkon, min ot.
+- Tolerance ot. část. zatížení
+- Max. výkon otáčky
+- Max. výkon max. ot.
+- Tolerance ot. plné zatížení
+- Čas zapalování
+- Doba dovětrání
+- Doběh ventilátoru při překročení TW / TB
+- Min.čas dovětrávání
+- Pož. otáčky pro stop max.
+- Výkonový rozsah
+- Spínač tlaku vzduchu
+- Spínač tlaku plynu
+- Úroveň dovětrávání
+- Nuc. dovětrávání chyba
+- Max. otáčky
+- Derivační konstanta Kp
+- Speed Tn
+- Speed Tv
+- Vysoušení komína
+- Pož.ot. vysouš. komína
+- Doba vysoušení komína
+- Pt1 time constant 1 when speed drops
+- Pt1 time constant 2 when speed drops
+- Pt1 time constant 3 when speed drops
+- Pt1 time constant 2 when speed increases
+- Pt1 upper speed threshold falling
+- Pt1 lower speed threshold falling
+- Lower limit manipulated variable fan
+- Upper limit manipulated variable fan
+- Adverse wind start speed
+- Adverse wind target speed
+- Adverse wind relative current
+- Adverse wind delta current
+- Adverse wind grad threshold
+- Adverse wind grad quantity
+- Adverse wind grad factor
+- Adverse wind speed mod down
+- Adverse wind speed mod up
+- Adverse wind SiPro Kp factor
+- Time to reset adverse wind algorithm
+- Adverse wind active
+
+## Informace (23 bodů)
+- Chybové hlášení
+- Vznik poruchy
+- Chybové hlášení 2
+- Vznik poruchy
+- Servisní hlášení
+- Místo údržby
+- Hlášení údržby 2
+- Místo údržby
+- Žádaná teplota kotle v ručním provozu
+- Žádaná teplota náběhu kaskády
+- Teplota kotle
+- Žádaná teplota kotle
+- Teplota zpátečky
+- TO1 - stav
+- TO2 - stav
+- Stav TO3
+- TV - stav
+- Kotel - stav
+- Stav  SithermPro
+- Čas
+- Telefon na servis
+- Tlak vody
+- Interní diagnostický kód
